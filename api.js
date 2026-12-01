@@ -1,7 +1,7 @@
 /* Kasir POS Gravion — koneksi aman ke Google Apps Script (v1.2.2). */
 (function () {
   'use strict';
-  var API_URL = 'https://script.google.com/macros/s/AKfycbyBrSwEFYQvfCbyHhJBl8ko4c1VW-JowhThdkMyHbubeu2-YPrAT9Bcg9lUAdKQJQZl/exec';
+  var API_URL = 'https://script.google.com/macros/s/AKfycbz5dF-tY2exmiGZF1jmllJHWkX1lB7l7XyBrXQdyvcd6rbUikCrZv-QLqt82qAVybnM/exec';
   var sequence = 0;
   var MAX_URL_LENGTH = 7500;
   var STICKY_STORAGE_KEY = 'KPG_STICKY_CID_MAP_V1';
